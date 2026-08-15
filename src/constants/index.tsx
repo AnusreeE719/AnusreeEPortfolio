@@ -184,7 +184,7 @@ const services: ServiceType[] = [
   },
   {
     title: 'Deployment',
-    desc: 'AWS EC2, Render, GitHub pages',
+    desc: 'AWS EC2, Render, Vercel, GitHub pages',
     icon: <Globe className='h-6 w-6 text-green-400'/>,
   },
   {
